@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экскурсии Шерегеш</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Якорь для быстрого возврата наверх -->
+    <div id="top"></div>
+
+    <!-- Фиксированная шапка сайта -->
+    <header class="page-header">
+        <div class="container">
+            <div class="logo">НАШ КАТАЛОГ</div>
+         <span class="phone-number" onclick="copyPhoneNumber(event)">
+    📞 по вопросам или для брони +7 (913) 131-59-94
+    <span class="copy-hint">нажмите чтобы скопировать</span>
+    <span class="copy-icon">📋</span>
+</span>
+                  <a class="social-link" href="https://vk.com/gesh_kvadro"  target="_blank"> VK </a>
+
+              <a class="social-link" href="https://max.ru/join/oqj-9MpopiQQNN0dgmDRzkGyzwbr0DYPCBFEFTfkG5I " target="_blank"> MAX  </a>
+
+                <a class="social-link" href="https://t.me/Gesh_bolotoxod " target="_blank">  Telegram  </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-container">
+        <!-- Раздел товаров / Фотогалерея с рамками -->
+        <div class="content">
+            <div class="photo-section card">
+                <h3>Примеры наших локаций экскурсий</h3>
+                <div class="photo-grid">
+                    <!-- фото мест покатушек -->
+                   
+
+                    <div class="photo-item frame-classic">
+                        <img src="q2.jpg" alt="Название места">
+                        <p class="product-title">Обзорная экскурсия</p>
+                    </div>
+
+                        <div class="photo-item frame-classic">
+                        <img src="q4.jpg" alt="Название места">
+                        <p class="product-title">Обзорная экскурсия</p>
+                    </div>
+
+                    <div class="photo-item frame-classic">
+                        <img src="q3.jpg" alt="Название места">
+                        <p class="product-title">Сарлыки</p>
+                    </div>
+
+                    
+                    <div class="photo-item frame-classic">
+                        <img src="q5.jpg" alt="Название места">
+                        <p class="product-title">Гора Утюя</p>
+                    </div>
+
+                    <div class="photo-item frame-classic">
+                        <img src="q6.jpg" alt="Название места">
+                        <p class="product-title">4 Ключ</p>
+                    </div>
+
+                    <div class="photo-item frame-classic">
+                        <img src="q7.jpg" alt="Название места">
+                        <p class="product-title">4 Ключ</p>
+                    </div>
+
+                    <div class="photo-item frame-classic">
+                        <img src="q8.jpg" alt="Название места">
+                        <p class="product-title">Гора Шахтерка</p>
+                    </div>
+ <div class="photo-item frame-classic">
+                        <img src="q9.jpg" alt="Название места">
+                        <p class="product-title">Гора Шахтерка</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Форма онлайн-бронирования -->
+<div class="card booking-section" style="margin-top: 30px;">
+    <h3 style="color: #fff; margin-bottom: 15px; font-size: 16px; letter-spacing: 0.5px;">ОНЛАЙН-БРОНИРОВАНИЕ ТУРА</h3>
+    <form id="orderForm" style="display: flex; flex-direction: column; gap: 12px;">
+        
+        <div style="display: flex; flex-direction: column; gap: 5px;">
+            <label style="color: #fff; font-size: 12px;">Ваше ФИО:</label>
+            <input type="text" id="clientName" name="name" placeholder="Иванов Иван Иванович" required 
+                   style="background: #2b4364; border: 1px solid #dae1e8; padding: 6px 10px; border-radius: 4px; color: #fff;">
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 5px;">
+            <label style="color: #fff; font-size: 12px;">Номер телефона:</label>
+            <input type="tel" id="clientPhone" name="phone" placeholder="+7 (999) 000-00-00" required 
+                   style="background: #2b4364; border: 1px solid #dae1e8; padding: 6px 10px; border-radius: 4px; color: #fff;">
+        </div>
+
+        <div style="display: flex; gap: 10px;">
+            <div style="flex: 1; display: flex; flex-direction: column; gap: 5px;">
+                <label style="color: #fff; font-size: 12px;">Тип техники:</label>
+                <select id="eqType" name="eqType" required 
+                        style="background: #2b4364; border: 1px solid #dae1e8; padding: 6px 10px; border-radius: 4px; color: #fff; height: 32px;">
+                    <option value="Квадроцикл">Квадроцикл</option>
+                    <option value="Снегоход">Снегоход</option>
+                    <option value="Болотоход">Болотоход</option>
+                </select>
+            </div>
+
+            <div style="flex: 1; display: flex; flex-direction: column; gap: 5px;">
+                <label style="color: #fff; font-size: 12px;">Маршрут экскурсии:</label>
+                <select id="route" name="route" required 
+                        style="background: #2b4364; border: 1px solid #dae1e8; padding: 6px 10px; border-radius: 4px; color: #fff; height: 32px;">
+                    <option value="Обзорная экскурсия">Обзорная экскурсия</option>
+                    <option value="Сарлыки">Сарлыки</option>
+                    <option value="Гора Утюя">Гора Утюя</option>
+                    <option value="4 Ключ">4 Ключ</option>
+                    <option value="Гора Шахтерка">Гора Шахтерка</option>
+                </select>
+            </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 5px;">
+            <label style="color: #fff; font-size: 12px;">Желаемая дата и время старта:</label>
+            <input type="datetime-local" id="dateTime" name="dateTime" required 
+                   style="background: #2b4364; border: 1px solid #dae1e8; padding: 6px 10px; border-radius: 4px; color: #fff;">
+        </div>
+
+        <button type="submit" id="submitBtn" 
+                style="background: #dae1e8; color: #2b587a; border: 1px solid #cad3dc; padding: 10px; border-radius: 4px; font-weight: bold; cursor: pointer; margin-top: 5px; transition: background 0.2s;">
+            ОТПРАВИТЬ ЗАЯВКУ
+        </button>
+        
+        <div id="formStatus" style="font-size: 13px; text-align: center; margin-top: 5px; display: none; font-weight: bold;"></div>
+    </form>
+</div>
+
+    <!-- Кнопка быстрого возврата наверх -->
+    <a href="#top" class="back-to-top">Наверх</a>
+
+</body>
+<script>
+function copyPhoneNumber(event) {
+    const phoneNumber = '+79131315994';
+    const element = event.currentTarget;
+    
+    // Добавляем класс анимации
+    element.classList.add('copied');
+    
+    // Копируем
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(phoneNumber)
+            .then(() => {
+                showNotification('✅ Номер скопирован! 📋');
+                // Меняем текст подсказки
+                const hint = element.querySelector('.copy-hint');
+                const originalText = hint.textContent;
+                hint.textContent = '✅ скопировано!';
+                hint.style.color = '#4CAF50';
+                
+                setTimeout(() => {
+                    element.classList.remove('copied');
+                    hint.textContent = originalText;
+                    hint.style.color = '';
+                }, 2000);
+            })
+            .catch(() => fallbackCopy(phoneNumber, element));
+    } else {
+        fallbackCopy(phoneNumber, element);
+    }
+}
+
+function fallbackCopy(text, element) {
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.style.cssText = 'position:fixed;opacity:0;pointer-events:none;';
+    document.body.appendChild(textarea);
+    textarea.select();
+    try {
+        document.execCommand('copy');
+        showNotification('✅ Номер скопирован! 📋');
+        const hint = element.querySelector('.copy-hint');
+        const originalText = hint.textContent;
+        hint.textContent = '✅ скопировано!';
+        hint.style.color = '#4CAF50';
+        setTimeout(() => {
+            element.classList.remove('copied');
+            hint.textContent = originalText;
+            hint.style.color = '';
+        }, 2000);
+    } catch (err) {
+        showNotification('❌ Не удалось скопировать номер');
+        element.classList.remove('copied');
+    }
+    document.body.removeChild(textarea);
+}
+// Добавляем анимацию для уведомления
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes fadeInOut {
+        0% { opacity: 0; transform: translateX(-50%) translateY(20px); }
+        15% { opacity: 1; transform: translateX(-50%) translateY(0); }
+        85% { opacity: 1; transform: translateX(-50%) translateY(0); }
+        100% { opacity: 0; transform: translateX(-50%) translateY(-20px); }
+    }
+`
+document.head.appendChild(style);
+document.addEventListener('DOMContentLoaded', () => {
+    const orderForm = document.getElementById('orderForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    if (orderForm) {
+        orderForm.addEventListener('submit', async (e) => {
+            e.preventDefault(); // Блокируем стандартную перезагрузку страницы
+
+            // Собираем данные из полей формы
+            const requestData = {
+                name: document.getElementById('clientName').value.strip ? document.getElementById('clientName').value.strip() : document.getElementById('clientName').value,
+                phone: document.getElementById('clientPhone').value,
+                eqType: document.getElementById('eqType').value,
+                route: document.getElementById('route').value,
+                dateTime: document.getElementById('dateTime').value
+            };
+
+            // Визуальный отклик: меняем состояние кнопки
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'ОТПРАВКА...';
+            submitBtn.style.opacity = '0.7';
+
+            try {
+                // Отправляем POST-запрос на эндпоинт твоего Express-сервера
+                const response = await fetch('/api/book', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(requestData)
+                });
+
+                const result = await response.json();
+
+                formStatus.style.display = 'block';
+
+                if (response.ok && result.success) {
+                    // Успешная запись в базу данных
+                    formStatus.style.color = '#4CAF50'; // Зеленый цвет успеха
+                    formStatus.innerText = result.message;
+                    orderForm.reset(); // Очищаем форму
+                } else {
+                    // Сервер вернул ошибку валидации
+                    formStatus.style.color = '#ff6b6b'; // Красный цвет ошибки
+                    formStatus.innerText = result.error || 'Произошла ошибка при отправке.';
+                }
+            } catch (error) {
+                // Ошибка сети или падение сервера
+                formStatus.style.display = 'block';
+                formStatus.style.color = '#ff6b6b';
+                formStatus.innerText = 'Не удалось связаться с сервером. Проверьте сеть или запуск Node.js.';
+            } finally {
+                // Возвращаем кнопку в исходное состояние
+                submitBtn.disabled = false;
+                submitBtn.innerText = 'ОТПРАВИТЬ ЗАЯВКУ';
+                submitBtn.style.opacity = '1';
+            }
+        });
+    }
+});
+document.addEventListener('DOMContentLoaded', () => {
+    const orderForm = document.getElementById('orderForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    // Ограничиваем календарь визуально прямо при загрузке страницы
+    const dateTimeInput = document.getElementById('dateTime');
+    if (dateTimeInput) {
+        const now = new Date();
+        const maxDate = new Date();
+        maxDate.setFullYear(now.getFullYear() + 1); // Максимум +1 год от текущего
+
+        // Форматируем под требования тега datetime-local (YYYY-MM-DDTHH:mm)
+        const formatDate = (date) => date.toISOString().slice(0, 16);
+        
+        dateTimeInput.min = formatDate(now);
+        dateTimeInput.max = formatDate(maxDate);
+    }
+
+    if (orderForm) {
+        orderForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const dateInputValue = document.getElementById('dateTime').value;
+            const selectedDate = new Date(dateInputValue);
+            const now = new Date();
+            const maxAllowedDate = new Date();
+            maxAllowedDate.setFullYear(now.getFullYear() + 1); // Барьер защиты на 1 год вперед
+
+            formStatus.style.display = 'block';
+
+            // 🛠️ ЖЕСТКАЯ ПРОВЕРКА ДАТЫ ПЕРЕД ОТПРАВКОЙ НА СЕРВЕР
+            if (selectedDate < now) {
+                formStatus.style.color = '#ff6b6b';
+                formStatus.innerText = 'Ошибка: Нельзя забронировать тур на прошедшее время!';
+                return;
+            }
+
+            if (selectedDate > maxAllowedDate) {
+                formStatus.style.color = '#ff6b6b';
+                formStatus.innerText = `Ошибка: Бронирование на ${selectedDate.getFullYear()} год недоступно. Максимум на 1 год вперед!`;
+                return;
+            }
+
+            // Если проверки пройдены — пакуем и отправляем
+            const requestData = {
+                name: document.getElementById('clientName').value.trim(),
+                phone: document.getElementById('clientPhone').value,
+                eqType: document.getElementById('eqType').value,
+                route: document.getElementById('route').value,
+                dateTime: dateInputValue
+            };
+
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'ОТПРАВКА...';
+
+            try {
+                const response = await fetch('/api/book', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(requestData)
+                });
+
+                const result = await response.json();
+
+                if (response.ok && result.success) {
+                    formStatus.style.color = '#4CAF50';
+                    formStatus.innerText = result.message;
+                    orderForm.reset();
+                    // Переинициализируем лимиты после сброса формы
+                    if (dateTimeInput) {
+                        dateTimeInput.min = formatDate(new Date());
+                    }
+                } else {
+                    formStatus.style.color = '#ff6b6b';
+                    formStatus.innerText = result.error || 'Произошла ошибка.';
+                }
+            } catch (error) {
+                formStatus.style.color = '#ff6b6b';
+                formStatus.innerText = 'Ошибка сети. Проверьте работу Node.js сервера.';
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = 'ОТПРАВИТЬ ЗАЯВКУ';
+            }
+        });
+    }
+});
+
+</script> 
+
+</html>
